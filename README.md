@@ -1,29 +1,116 @@
-# ОКБ скринингтік белгілерін математикалық талдау
 
-Бастапқы NeuroCheck дизайны сақталған ғылыми жоба сайты. Қазақ тілі әдепкі тіл; EN / РУС ауыстырғыштары, тақырып түстері және анимациялар сақталған.
+# NeuroCheck
 
-## Ғылыми шекаралар
+### Research-backed mental health monitoring
 
-- 60 анкета: жеке жауаптар әлі тексерілмеген.
-- 21/60 = 35% және шартты Уилсон интервалы [24.2; 47.6]% — алдын ала мәлімет.
-- 8/15 есебі — жеке оқу мысалы.
-- Байес параметрлері модельдік немесе сыртқы жарияланымнан алынған; осы іріктемеде валидацияланбаған.
-- Жеті мәндік қатар — иллюстрация; AR(1) нүктелік болжамы мен демонстрациялық 25% қате ережесі көрсетілген.
-- C++ — прототип, Telegram-бот — тұжырымдама. Скрининг диагноз емес.
+[Live Website](https://www.neurocheck.space/)
 
-Есептер, алғышарттар және дереккөздер: [research-notes.md](docs/research-notes.md).
+## Overview
 
-## Іске қосу және тексеру
+NeuroCheck is a research-backed mental health technology project exploring how Bayesian modelling, statistical inference and longitudinal analysis can support the responsible interpretation of mental health screening signals.
 
-Node.js 20+ және Python 3. Қосымша пакет қажет емес.
+The project aims to help educational institutions and mental health professionals understand statistical uncertainty and behavioural patterns without replacing clinical judgement.
 
-```sh
-npm test
-npm run check
-npm run build
-npm run dev
+## Research Foundation
+
+Developed at Nazarbayev Intellectual School in Almaty, Kazakhstan, NeuroCheck investigates the mathematical reliability of obsessive-compulsive screening signals.
+
+The research includes:
+
+- 64 anonymous survey responses
+- Bayesian probability and positive predictive value (PPV)
+- Rogan–Gladen misclassification correction
+- Wilson confidence intervals
+- Student's t-distribution prediction intervals
+- Autoregressive modelling (AR(1))
+- Monte Carlo simulations
+- Statistical robustness and sensitivity analysis
+
+## Key Features
+
+- Interactive mathematical calculators
+- Bayesian screening probability analysis
+- Longitudinal data visualisation
+- Statistical uncertainty estimation
+- AR(1) forecasting demonstrations
+- Responsive interface
+- Light and dark modes
+- English, Kazakh and Russian language support
+
+## Social Innovation
+
+NeuroCheck aims to address the gap between mental health screening results and their responsible interpretation.
+
+Potential beneficiaries include:
+
+- School psychologists
+- Educational institutions
+- Mental health researchers
+- Student support organisations
+
+The proposed sustainability model includes free educational resources and institutional subscriptions for future professional tools.
+
+## Technology Stack
+
+- HTML5
+- CSS3
+- JavaScript
+- Node.js
+- GitHub Pages
+- Vercel
+
+## Getting Started
+
+Clone the repository:
+
+```bash
+git clone https://github.com/shozy-frenia/my-pitch.git
+cd my-pitch
 ```
 
-Жергілікті бет: http://127.0.0.1:4173. `dist/` — дайын статикалық жинақ. Негізгі файлдар түбірде де сақталады, сондықтан GitHub Pages бұрынғыдай түбірден жариялай алады. Доменге арналған `CNAME` сақталған; Vercel конфигурациясы `dist/` жинағын жариялайды.
+Open `index.html` in your browser to explore the website locally.
 
-Бұрынғы қосымша сервис беттері және пайдаланылмайтын сыртқы AI endpoint жойылған. Сайт сыртқы API-ге немесе дерек жинау сервисіне сұрау жібермейді.
+Run automated tests:
+
+```bash
+npm test
+```
+
+## Development Roadmap
+
+- Improve statistical modelling and visualisation
+- Conduct stakeholder interviews
+- Develop privacy-preserving monitoring tools
+- Explore institutional partnerships
+- Obtain appropriate ethical approval for further research
+- Pursue professional and clinical validation
+- Develop a sustainable social innovation model
+
+## Research and Competition Status
+
+- RKNP research submitted for republican-stage expert evaluation
+- Diamond Challenge 2027 — Social Innovation preparation
+
+## Ethics and Limitations
+
+NeuroCheck is a research prototype, not a clinically validated diagnostic tool.
+
+The mathematical demonstrations do not constitute medical advice, diagnosis or treatment recommendations.
+
+Further ethical review, professional collaboration and clinical validation are required before real-world clinical implementation.
+
+## Author
+
+**Kozykorpesh Kydyrbek**
+
+Grade 11 Student  
+Nazarbayev Intellectual School  
+Almaty, Kazakhstan
+
+## Website
+
+https://www.neurocheck.space/
+
+---
+
+**NeuroCheck — Beyond Screening. Towards Reliable Mental Health Monitoring.**
